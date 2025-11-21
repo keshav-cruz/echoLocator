@@ -13,3 +13,4 @@ source .env/bin/activate
 pip install -r req.txt
 python game.py
 ```
+Enjoy
